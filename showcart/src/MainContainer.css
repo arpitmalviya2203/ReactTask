@@ -1,0 +1,29 @@
+.main-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    width: 90%;
+    margin:20px auto;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    margin:20px 0;
+}
+
+.pagination button {
+    padding: 8px 12px;
+    background-color: rgb(112, 157, 239);
+    color:white;
+    border-radius: 5px;
+}
+
+.pagination button.active{
+    background-color: rgb(21, 77, 129);
+}
+
+.pagination button.disabled {
+    background-color: grey;
+}

@@ -1,0 +1,27 @@
+.card-body {
+    background-color: aqua;
+    border:3px solid black;
+    position: relative;
+}
+
+.remove-btn{
+    position:absolute;
+    top:8px;
+    right:8px;
+    background: transparent;
+    color:red;
+}
+
+.user-id{
+    font-size:22px;
+    font-weight:550;
+}
+
+.card-title{
+    font-weight: 550;
+    font-size:22px;
+}
+
+.card-desc{
+    line-height: 23px;
+}
